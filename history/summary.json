@@ -36,7 +36,7 @@
     "timeDay": 650,
     "timeWeek": 1117,
     "timeMonth": 831,
-    "timeYear": 805,
+    "timeYear": 802,
     "dailyMinutesDown": {
       "2026-01-20": 18,
       "2026-03-04": 47,
@@ -59,7 +59,7 @@
     "timeDay": 868,
     "timeWeek": 665,
     "timeMonth": 582,
-    "timeYear": 891,
+    "timeYear": 892,
     "dailyMinutesDown": {
       "2025-12-23": 22,
       "2025-12-25": 43,
@@ -86,7 +86,7 @@
     "timeDay": 1478,
     "timeWeek": 1784,
     "timeMonth": 1736,
-    "timeYear": 1508,
+    "timeYear": 1509,
     "dailyMinutesDown": {
       "2026-01-20": 17,
       "2026-04-02": 17,
@@ -99,18 +99,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/lara.codext.de.ico",
     "slug": "codext-server-lara",
     "status": "down",
-    "uptime": "93.86%",
+    "uptime": "93.85%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "75.02%",
+    "uptimeYear": "75.01%",
     "time": 496,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 489,
     "dailyMinutesDown": {
-      "2026-12-03": 1327,
+      "2026-12-03": 1392,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
@@ -258,12 +258,12 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "57.07%",
+    "uptimeYear": "57.08%",
     "time": 2569,
     "timeDay": 1581,
     "timeWeek": 1732,
     "timeMonth": 1592,
-    "timeYear": 2322,
+    "timeYear": 2319,
     "dailyMinutesDown": {
       "2026-02-18": 1239,
       "2026-02-17": 1440,
@@ -473,7 +473,7 @@
     "slug": "pay-story-api",
     "status": "up",
     "uptime": "99.59%",
-    "uptimeDay": "0.09%",
+    "uptimeDay": "4.64%",
     "uptimeWeek": "57.79%",
     "uptimeMonth": "90.29%",
     "uptimeYear": "98.35%",
@@ -576,7 +576,7 @@
     "timeDay": 1089,
     "timeWeek": 918,
     "timeMonth": 1042,
-    "timeYear": 982,
+    "timeYear": 983,
     "dailyMinutesDown": {
       "2025-12-05": 33,
       "2026-04-29": 40,
@@ -605,7 +605,7 @@
     "timeDay": 1391,
     "timeWeek": 796,
     "timeMonth": 903,
-    "timeYear": 1298,
+    "timeYear": 1299,
     "dailyMinutesDown": {
       "2025-12-05": 33,
       "2026-01-10": 39,
@@ -653,7 +653,7 @@
     "timeDay": 595,
     "timeWeek": 748,
     "timeMonth": 713,
-    "timeYear": 693,
+    "timeYear": 694,
     "dailyMinutesDown": {
       "2026-03-04": 47,
       "2026-04-07": 26
@@ -676,7 +676,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-03": 1327,
+      "2026-12-03": 1393,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
@@ -1060,7 +1060,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-03": 1327,
+      "2026-12-03": 1393,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
@@ -1442,7 +1442,7 @@
     "timeDay": 615,
     "timeWeek": 675,
     "timeMonth": 699,
-    "timeYear": 801,
+    "timeYear": 802,
     "dailyMinutesDown": {
       "2026-04-23": 60,
       "2026-06-24": 34
@@ -1465,7 +1465,7 @@
     "timeMonth": 73,
     "timeYear": 117,
     "dailyMinutesDown": {
-      "2026-12-03": 1327,
+      "2026-12-03": 1393,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
